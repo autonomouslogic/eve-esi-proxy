@@ -1,5 +1,9 @@
 EVE ESI Proxy Changelog
 
+## <small>1.3.43 (2026-12-07)</small>
+
+* fix(deps): update all non-major dependencies (#179) ([8248ee6](https://github.com/autonomouslogic/eve-esi-proxy/commit/8248ee6)), closes [#179](https://github.com/autonomouslogic/eve-esi-proxy/issues/179)
+
 ## <small>1.3.42 (2026-11-24)</small>
 
 * fix: Updated ESI spec ([9951195](https://github.com/autonomouslogic/eve-esi-proxy/commit/9951195))
