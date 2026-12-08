@@ -1,5 +1,9 @@
 EVE ESI Proxy Changelog
 
+## <small>1.3.44 (2026-12-08)</small>
+
+* fix(deps): update dependency com.autonomouslogic.commons:commons-java to v1.11.5 (#180) ([c361658](https://github.com/autonomouslogic/eve-esi-proxy/commit/c361658)), closes [#180](https://github.com/autonomouslogic/eve-esi-proxy/issues/180)
+
 ## <small>1.3.43 (2026-12-07)</small>
 
 * fix(deps): update all non-major dependencies (#179) ([8248ee6](https://github.com/autonomouslogic/eve-esi-proxy/commit/8248ee6)), closes [#179](https://github.com/autonomouslogic/eve-esi-proxy/issues/179)
