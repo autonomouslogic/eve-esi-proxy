@@ -3840,8 +3840,8 @@
             "type": "boolean"
           },
           "skinr_id": {
-            "description": "SKINR identifier",
-            "type": "string"
+            "$ref": "#/components/schemas/SkinrID",
+            "description": "SKINR identifier"
           },
           "unactivated": {
             "description": "Number of unactivated copies of this SKINR",
@@ -4325,8 +4325,8 @@
             "description": "Character that posted the listing"
           },
           "skinr_id": {
-            "description": "SKINR license identifier",
-            "type": "string"
+            "$ref": "#/components/schemas/SkinrID",
+            "description": "SKINR license identifier"
           },
           "state": {
             "description": "Lifecycle state of the listing",
@@ -11453,8 +11453,8 @@
             "description": "SKINR creator character ID"
           },
           "id": {
-            "description": "SKINR ID",
-            "type": "string"
+            "$ref": "#/components/schemas/SkinrID",
+            "description": "SKINR ID"
           },
           "layout": {
             "$ref": "#/components/schemas/CosmeticsSkinrLayout",
@@ -14874,8 +14874,8 @@
             "description": "Character that posted the listing"
           },
           "skinr_id": {
-            "description": "SKINR license identifier",
-            "type": "string"
+            "$ref": "#/components/schemas/SkinrID",
+            "description": "SKINR license identifier"
           },
           "state": {
             "description": "Lifecycle state of the listing",
@@ -15016,6 +15016,12 @@
         "format": "int64",
         "type": "integer",
         "x-common-model": "true"
+      },
+      "SkinrID": {
+        "examples": [
+          "00cbd91c168563120464ebe2eef0afadbe9c997774d353a9d3d6d78beb01b8c5"
+        ],
+        "type": "string"
       },
       "SkyhooksRaidable": {
         "properties": {
@@ -29288,8 +29294,8 @@
             "name": "skinr_id",
             "required": true,
             "schema": {
-              "description": "SKINR identifier",
-              "type": "string"
+              "$ref": "#/components/schemas/SkinrID",
+              "description": "SKINR identifier"
             }
           },
           {
